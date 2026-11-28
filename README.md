@@ -9,30 +9,6 @@ Mô hình được xây dựng từ đầu (training from scratch), không sử 
 
 Quá trình triển khai được thực hiện trên Google Colab, sử dụng Python và PyTorch, bao gồm các bước chuẩn bị dữ liệu, xây dựng mô hình, huấn luyện, đánh giá hiệu suất và thử nghiệm dự đoán trên hình ảnh đầu vào.
 
-## Bộ dữ liệu CIFAR-10
-
-CIFAR-10 là bộ dữ liệu hình ảnh được sử dụng phổ biến trong các bài toán Machine Learning và Deep Learning, đặc biệt là bài toán phân loại hình ảnh.
-
-Bộ dữ liệu bao gồm 60.000 ảnh màu RGB với kích thước 32 × 32 pixel, được chia thành 10 lớp đối tượng.
-
-| Tập dữ liệu | Số lượng ảnh |
-|---|---:|
-| Training | 50.000 |
-| Testing | 10.000 |
-| Tổng cộng | 60.000 |
-
-10 lớp đối tượng của CIFAR-10 bao gồm:
-
-| STT | Class | STT | Class |
-|---|---|---|---|
-| 1 | airplane | 6 | frog |
-| 2 | automobile | 7 | horse |
-| 3 | bird | 8 | ship |
-| 4 | cat | 9 | truck |
-| 5 | deer | 10 | - |
-
-Các ảnh trong bộ dữ liệu có kích thước nhỏ, chứa nhiều biến thể về góc nhìn, màu sắc, nền và hình dạng, tạo ra thách thức cho quá trình học và phân loại của mô hình.
-
 ## Tiền xử lý dữ liệu
 
 Trước khi đưa dữ liệu vào mô hình CNN, bộ dữ liệu được xử lý nhằm đảm bảo các ảnh có định dạng phù hợp với quá trình huấn luyện.
@@ -81,7 +57,7 @@ Mô hình CNN được huấn luyện bằng cách sử dụng hàm mất mát C
 | Learning Rate | ... |
 | Batch Size | ... |
 | Số Epoch | 10 |
-| Phần cứng | Google Colab GPU (nếu sử dụng) |
+| Phần cứng | Google Colab CPU|
 
 Quá trình huấn luyện được thực hiện qua 10 Epoch. Trong mỗi Epoch, mô hình tiếp nhận các Batch dữ liệu, thực hiện Forward Propagation, tính Loss, Backpropagation và cập nhật trọng số thông qua Optimizer.
 
